@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Clubs | CampusConnect</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .clubs-page {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .clubs-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .clubs-heading h1 {
+            color: #12346b;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .clubs-heading p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .club-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .club-card {
+            background: white;
+            border: 1px solid #e1e7f0;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        .club-card .club-icon {
+            font-size: 35px;
+        }
+
+        .club-card h2 {
+            color: #12346b;
+            font-size: 20px;
+            margin: 15px 0 10px;
+        }
+
+        .club-card p {
+            color: #555;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .club-card a {
+            display: inline-block;
+            margin-top: 15px;
+            background: #1769d2;
+            color: white;
+            padding: 11px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .club-card a:hover {
+            background: #104b9a;
+        }
+
+        .join-message {
+            text-align: center;
+            background: #edf4ff;
+            padding: 30px 20px;
+            border-radius: 12px;
+            margin-top: 40px;
+        }
+
+        .join-message h2 {
+            color: #12346b;
+        }
+
+        .join-message a {
+            display: inline-block;
+            background: #1769d2;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        .page-footer {
+            text-align: center;
+            padding: 22px;
+            background: #102b55;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>CampusConnect</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="clubs.html">Available Clubs</a>
+        <a href="register.html">Register</a>
+    </nav>
+</header>
+
+<main class="clubs-page">
+
+    <section class="clubs-heading">
+        <h1>Explore Available Clubs</h1>
+        <p>
+            Discover your interests, develop new skills,
+            meet new people and become part of our campus community.
+        </p>
+    </section>
+
+    <section class="club-grid">
+
+        <article class="club-card">
+            <div class="club-icon">💻</div>
+            <h2>ICT & Technology Club</h2>
+            <p>
+                Explore technology, programming, innovation,
+                computer skills and digital solutions.
+            </p>
+            <a href="register.html">Join This Club</a>
+        </article>
+
+        <article class="club-card">
+            <div class="club-icon">🤖</div>
+            <h2>AI & Robotics Club</h2>
+            <p>
+                Learn about artificial intelligence, robotics,
+                automation and emerging technologies.
+            </p>
+            <a href="register.html">Join This Club</a>
+        </article>
+
+        <article class="club-card">
+            <div class="club-icon">⚽</div>
+            <h2>Sports Club</h2>
+            <p>
+                Participate in sporting activities, competitions,
+                teamwork and physical fitness.
+            </p>
+            <a href="register.html">Join This Club</a>
+        </article>
+
+        <article class="club-card">
+            <div class="club-icon">🎭</div>
+            <h2>Drama & Performing Arts</h2>
+            <p>
+                Develop your creativity through drama, acting,
+                music, dance and performances.
+            </p>
+            <a href="register.html">Join This Club</a>
+        </article>
+
+        <article class="club-card">
+            <div class="club-icon">🌱</div>
+            <h2>Environmental Club</h2>
+            <p>
+                Promote environmental awareness, conservation,
+                sustainability and community activities.
+            </p>
+            <a href="register.html">Join This Club</a>
+        </article>
+
+        <article class="club-card">
+            <div class="club-icon">📚</div>
+            <h2>Debate & Literature Club</h2>
+            <p>
+                Improve public speaking, critical thinking,
+                reading, writing and communication skills.
+            </p>
+            <a href="register.html">Join This Club</a>
+        </article>
+
+        <article class="club-card">
+            <div class="club-icon">💼</div>
+            <h2>Entrepreneurship Club</h2>
+            <p>
+                Learn business skills, leadership, financial
+                literacy and how to develop business ideas.
+            </p>
+            <a href="register.html">Join This Club</a>
+        </article>
+
+        <article class="club-card">
+            <div class="club-icon">❤️</div>
+            <h2>Community Service Club</h2>
+            <p>
+                Take part in volunteering, charity work,
+                mentorship and community development.
+            </p>
+            <a href="register.html">Join This Club</a>
+        </article>
+
+    </section>
+
+    <section class="join-message">
+        <h2>Ready to Become a Member?</h2>
+        <p>Choose a club and start your campus journey today.</p>
+        <a href="register.html">Register Now</a>
+    </section>
+
+</main>
+
+<footer class="page-footer">
+    <p>&copy; 2026 CampusConnect. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

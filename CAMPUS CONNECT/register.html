@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusConnect | Student Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">CAMPUS<span>CONNECT</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="clubs.html">Available Clubs</a>
+        <a class="active" href="register.html">Registration</a>
+    </nav>
+</header>
+
+<section>
+    <div class="section-title">
+        <h2>Student Club Registration</h2>
+        <p>Complete the form below to join your preferred student club.</p>
+    </div>
+
+    <div class="form-container">
+
+        <form action="#" method="post">
+
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname"
+                placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="regno">Student Registration Number</label>
+                <input type="text" id="regno" name="regno"
+                placeholder="Enter registration number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                placeholder="Enter phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="course">Course of Study</label>
+                <input type="text" id="course" name="course"
+                placeholder="Enter your course" required>
+            </div>
+
+            <div class="form-group">
+                <label for="year">Year of Study</label>
+                <select id="year" name="year" required>
+                    <option value="">Select year</option>
+                    <option>First Year</option>
+                    <option>Second Year</option>
+                    <option>Third Year</option>
+                    <option>Fourth Year</option>
+                    <option>Fifth Year</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="club">Preferred Club</label>
+                <select id="club" name="club" required>
+                    <option value="">Choose a club</option>
+                    <option>Technology Club</option>
+                    <option>Entrepreneurship Club</option>
+                    <option>Cybersecurity Club</option>
+                    <option>Social and Cultural Club</option>
+                    <option>Sports Club</option>
+                    <option>Literature Club</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="reason">Why do you want to join?</label>
+                <textarea id="reason" name="reason"
+                rows="4" placeholder="Tell us about your interests"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" required>
+                    I confirm that the information provided is correct.
+                </label>
+            </div>
+
+            <button type="submit" class="btn">
+                Submit Registration
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<footer>
+    <h3>CAMPUSCONNECT</h3>
+    <p>Connecting Students. Building Communities.</p>
+    <p>© 2026 CampusConnect. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
